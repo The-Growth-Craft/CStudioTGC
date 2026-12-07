@@ -1,0 +1,13 @@
+{
+  "name": "CStudioTGC",
+  "owner": { "name": "The Growth Craft" },
+  "plugins": [
+    {
+      "name": "studio",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": ["./skills/install-studio", "./skills/update-studio"],
+      "license": "Proprietary"
+    }
+  ]
+}
