@@ -61,7 +61,7 @@ a { color: inherit; }
 @keyframes float3 { to { translate: 10px 16px; rotate: 5deg; } }
 .app { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; gap: 12px; }
 .top, .panel, .sec, .hero { background: var(--glass); border: 1px solid var(--glass-edge); -webkit-backdrop-filter: blur(22px) saturate(150%); backdrop-filter: blur(22px) saturate(150%); box-shadow: 0 14px 40px var(--shadow); }
-.top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-width: 0; position: sticky; top: 0; z-index: 4; background: var(--panel); border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding-block: max(8px, env(safe-area-inset-top, 0px)) 8px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-width: 0; position: sticky; top: 0; z-index: 5; background: var(--panel); border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding-block: max(8px, env(safe-area-inset-top, 0px)) 8px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .brand { display: flex; align-items: center; gap: 9px; font-family: var(--display); font-size: 23px; line-height: 1; letter-spacing: -.01em; white-space: nowrap; margin-right: 8px; }
 .brand em { color: var(--accent); }
 .orb { flex: none; display: block; width: 20px; height: 20px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #fff 0, rgba(255, 255, 255, 0) 38%), conic-gradient(from 210deg, #FF9E86, #F58AD0, #9C8BFA, #7FBEF9, #FF9E86); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .6), 0 3px 8px rgba(106, 79, 208, .3); }
@@ -444,7 +444,7 @@ input[type=text], input[type=url], input[type=date], select, textarea { backgrou
 .seg button[aria-pressed=true] { background: var(--ink); color: var(--bg); box-shadow: none; }
 .panel h2, .sec h2 { font-weight: 800; font-size: 18px; letter-spacing: -.02em; }
 .folders { display: contents; }
-.head { position: relative; z-index: 5; }
+.head { position: relative; z-index: 4; }
 .cnote { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 10px; padding: 10px 14px; border: 1px solid var(--accent); border-radius: var(--r-md); background: var(--panel); color: var(--ink); font-size: 13px; line-height: 1.45; }
 .cnote p { flex: 1 1 260px; min-width: 0; margin: 0; }
 .cnote-body { flex: 1 1 320px; min-width: 0; }
@@ -881,7 +881,7 @@ input[type=number]:focus { outline: 0; border-color: var(--accent); box-shadow: 
 </nav>
 <span class="spacer"></span>
 <span class="status" id="status" role="status"></span>
-<span class="appver" id="appVer" hidden>Version 1.0 (build 408)</span>
+<span class="appver" id="appVer" hidden>Version 1.0 (build 409)</span>
 </header>
 <main class="view" id="viewStudio" data-opening="true">
 <div class="opening" id="opening" role="status"><span class="opendot" aria-hidden="true"></span>Opening your carousels...</div>

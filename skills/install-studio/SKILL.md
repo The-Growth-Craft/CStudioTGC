@@ -39,7 +39,7 @@ Do not try to type the page out or publish it any other way.
 7. Give the user the link and tell them:
    - Open it. The first time, Studio asks for a few permissions (to use Claude, save carousels, keep photos and download files). Allow them, or Studio can't save their work.
    - Studio starts empty: pick or set up a Brand Kit, then write a request.
-   - Keep the link. To update later, they check for plugin updates and then say "update my studio" in the Code tab.
+   - Keep the link. To update later (say it in these words): "When you get an update email, go to Settings > Plugins, open the CStudioTGC menu and click Check for updates. Then, in the Code tab, say: update my studio."
 8. Offer once to pin it to their sidebar, and pin it only if they say yes.
 
 ## Rules
