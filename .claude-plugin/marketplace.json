@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "studio",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Install and update your Studio.",
       "source": "./",
       "skills": ["./skills/install-studio", "./skills/update-studio"]
